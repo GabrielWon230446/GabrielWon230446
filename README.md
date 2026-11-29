@@ -2,7 +2,7 @@
 - Applied Data Sciences and AI student
 - Currently looking for internship
 - proficiency: python/SQL
-- My life is constituted with birding and motorcycle
+- My life consists of birding and motorcycle
 - proud parent of 4 fur babies 
 <!--
 **GabrielWon230446/GabrielWon230446** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

@@ -1,4 +1,5 @@
 ### 
+- based in the Netherlands
 - Applied Data Sciences and AI student
 - Currently looking for internship
 - proficiency: python/SQL

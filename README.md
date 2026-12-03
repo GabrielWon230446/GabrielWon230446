@@ -10,7 +10,7 @@ Final-year **Applied Data Science & AI** student at **Breda University of Applie
 
 ### Featured Projects
 
-#### 🦅 [BirdCull](https://github.com/YOUR_USERNAME/BirdCull) — Open-Source Wildlife Photo Culling App
+#### 🦅 [BirdCull](https://github.com/gabrielwon230446/BirdCull) — Open-Source Wildlife Photo Culling App
 An end-to-end desktop application that automatically groups burst shots, scores sharpness/exposure, identifies species, and writes metadata to Adobe Lightroom XMP files.
 - **Eye & Beak Localisation:** Trained a ResNet50 heatmap model on **~62k deduplicated bird annotations** (NABirds, CUB-200, PASCAL-Part, Ningxia), raising localisation accuracy from **32% to 97%** (within 2% of bird size).
 - **Out-of-Distribution Filtering:** Built an uncertainty-based non-bird filter that eliminated **82% (130/158)** of false detections on a real shoot with only **2** false alarms.
@@ -42,7 +42,7 @@ A perception pipeline designed to keep mobile robot localisation stable in crowd
 
 ### Connect
 
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
+- **LinkedIn:** [www.linkedin.com/in/gabrielwon1145](www.linkedin.com/in/gabrielwon1145)
 - **Email:** gabrielwhn@gmail.com
 <!--
 **GabrielWon230446/GabrielWon230446** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
